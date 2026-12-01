@@ -17,4 +17,4 @@ Renovate's `argocd` manager reads the whole `targetRevision` as the version and 
 
 ## Link to the Renovate PR
 
-<!-- TODO: add PR link -->
+https://github.com/renovatebot/renovate/pull/48528
