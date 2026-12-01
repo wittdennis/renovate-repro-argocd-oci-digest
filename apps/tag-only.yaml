@@ -1,0 +1,13 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: tag-only
+spec:
+  project: default
+  source:
+    repoURL: oci://ghcr.io/grafana/helm-charts/grafana-operator
+    path: .
+    targetRevision: 5.26.0
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: grafana-operator

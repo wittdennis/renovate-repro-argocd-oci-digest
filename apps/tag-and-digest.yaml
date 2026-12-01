@@ -1,0 +1,13 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: tag-and-digest
+spec:
+  project: default
+  source:
+    repoURL: oci://ghcr.io/grafana/helm-charts/grafana-operator
+    path: .
+    targetRevision: 5.21.0@sha256:57578767558b07791344af792b054500017e8732f928aa493dc13c246447d9e1
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: grafana-operator
